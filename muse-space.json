@@ -1,0 +1,11 @@
+{
+  "spec": "1",
+  "name": "羊毛雷达",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": ["羊毛", "免费福利", "巡检", "卡片"],
+  "summary": "每天早晚巡检免费福利，核实后做成卡片",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
